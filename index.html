@@ -1,0 +1,385 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tanya Saraswat | Customer Success</title>
+<meta name="description" content="Tanya Saraswat: Customer Success professional with four years of enterprise client experience at HDFC Bank and PwC, building hands-on SaaS skills in Power BI, SQL, Make.com and HubSpot.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+/* =====================================================================
+   DESIGN (colours, fonts, layout). You normally don't need to edit this.
+   To change the content, scroll down to the HTML sections below.
+   ===================================================================== */
+:root{
+  --bg:#ffffff; --ink:#111111; --mute:#55565a; --plate:#d8d8d4;
+  --soft:#f1f1ee; --line:#d0d0cc; --yel:#ffe600;
+}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 "Hanken Grotesk",system-ui,sans-serif}
+h1,h2,h3{font-weight:700;letter-spacing:-.02em;line-height:1.1;margin:0;text-wrap:balance}
+a{color:inherit}
+img{max-width:100%;display:block}
+.wrap{max-width:1180px;margin:0 auto;padding-inline:max(5vw,18px)}
+.band{padding-block:clamp(44px,6vw,80px)}
+.soft{background:var(--soft)}
+.h2{font-size:clamp(28px,3.4vw,40px)}
+.lede{color:var(--mute);margin:12px 0 0;max-width:64ch}
+.kicker{display:inline-block;background:var(--yel);color:#111;font-weight:700;font-size:13.5px;padding:3px 10px;border-radius:3px;margin-bottom:12px}
+
+/* header */
+.top{position:sticky;top:0;z-index:5;background:rgba(255,255,255,.94);backdrop-filter:blur(6px);border-bottom:1px solid var(--line)}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:14px;min-height:60px;flex-wrap:wrap}
+.top b{font-size:17px}
+.top nav{display:flex;gap:2px;flex-wrap:wrap}
+.top nav a{text-decoration:none;padding:10px 12px;border-radius:6px;font-weight:500;color:var(--mute)}
+.top nav a:hover,.top nav a:focus-visible{color:var(--ink);background:var(--soft);outline:none}
+
+/* introduction */
+.hero{padding-top:clamp(40px,6vw,80px)}
+.hero h1{font-size:clamp(36px,5vw,58px);max-width:18ch}
+.hero p{font-size:18px;color:var(--mute);max-width:62ch;margin:18px 0 0}
+.btns{display:flex;flex-wrap:wrap;gap:10px;margin-top:26px}
+.btn{display:inline-flex;align-items:center;min-height:46px;padding:0 18px;border-radius:6px;font-weight:600;text-decoration:none;border:1.5px solid var(--ink)}
+.btn.pri{background:var(--ink);color:#fff}
+.btn:hover,.btn:focus-visible{outline:3px solid var(--yel);outline-offset:2px}
+.figs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;margin-top:clamp(36px,5vw,56px);border-top:2px solid var(--ink)}
+.figs div{padding:16px 16px 0 0}
+.figs strong{display:block;font-size:clamp(28px,3.2vw,40px);letter-spacing:-.02em;line-height:1.1}
+.figs span{display:block;font-size:14.5px;color:var(--mute);margin-top:4px}
+
+/* timeline */
+.tl{list-style:none;margin:30px 0 0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border-top:2px solid var(--ink)}
+.tl li{position:relative;padding:22px 18px 0 0}
+.tl li::before{content:"";position:absolute;top:-8px;left:0;width:14px;height:14px;border-radius:50%;background:var(--bg);border:2px solid var(--ink)}
+.tl li.now::before{background:var(--yel)}
+.tl .d{display:block;font-size:14px;color:var(--mute)}
+.tl b{display:block;margin-top:2px}
+.tl p{margin:6px 0 0;font-size:15px;color:var(--mute)}
+
+/* experience */
+.role{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:clamp(24px,4vw,56px);margin-top:34px}
+.role h3{font-size:22px}
+.role .d{color:var(--mute);font-size:14.5px;margin-top:6px}
+.role p{margin:0 0 14px}
+.cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:8px}
+.card{background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:18px}
+.card h4{margin:0 0 6px;font-size:16.5px}
+.card p{margin:0;font-size:15px;color:var(--mute)}
+.demos{margin-top:40px;background:var(--plate);border-radius:10px;padding:clamp(18px,3vw,32px)}
+.demos h3{font-size:22px}
+.demos .lede{color:#333}
+.demos .cards{margin-top:18px}
+.demo .tag{display:inline-block;font-size:12.5px;font-weight:700;background:var(--yel);color:#111;padding:2px 8px;border-radius:3px;margin-top:10px}
+.demo dl{margin:10px 0 0;font-size:14.5px}
+.demo dt{font-weight:700}
+.demo dd{margin:0 0 6px;color:var(--mute)}
+
+/* projects */
+.proj{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:clamp(22px,4vw,48px);align-items:start;padding-block:36px;border-top:1px solid var(--line)}
+.proj:first-of-type{border-top:0}
+.shot{margin:0;background:var(--plate);padding:12px;border-radius:6px}
+.shot img{background:#fff}
+.shot figcaption{font-size:13.5px;color:#333;margin-top:8px}
+.proj h3{font-size:clamp(22px,2.4vw,28px)}
+.proj .sum{margin:10px 0 0}
+.proj ul{margin:14px 0 0;padding-left:18px}
+.proj li{margin-bottom:6px}
+.tools{display:flex;flex-wrap:wrap;gap:6px;margin:14px 0 0;padding:0;list-style:none}
+.tools li{border:1px solid var(--line);border-radius:999px;padding:4px 11px;font-size:13.5px;margin:0}
+.proj .btn{margin-top:18px}
+.next{margin-top:24px;border:1.5px dashed var(--mute);border-radius:8px;padding:20px}
+.next h3{font-size:19px}
+.next p{margin:6px 0 0;color:var(--mute)}
+
+/* skills */
+.skills{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(18px,3vw,36px);margin-top:30px}
+.skills h3{font-size:18px;padding-bottom:10px;border-bottom:2px solid var(--ink)}
+.skills ul{list-style:none;margin:12px 0 0;padding:0}
+.skills li{padding:7px 0;border-bottom:1px solid var(--line);font-size:15.5px}
+.skills li small{color:var(--mute)}
+
+/* contact */
+.contact{background:var(--ink);color:#fff}
+.contact .wrap{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:28px;align-items:end}
+.contact p{opacity:.85;margin:12px 0 0}
+.links{display:grid;gap:12px;font-size:17px}
+.links a{color:#fff;text-underline-offset:4px;overflow-wrap:anywhere}
+.links a:hover,.links a:focus-visible{color:var(--yel)}
+footer.foot{background:var(--ink);color:#fff;opacity:.92;font-size:13.5px;border-top:1px solid #333}
+footer.foot .wrap{padding-block:20px;display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap}
+
+@media(max-width:900px){
+  .cards{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+  .figs{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+  .figs div{padding-bottom:14px}
+  .tl{grid-template-columns:minmax(0,1fr) minmax(0,1fr);row-gap:26px;border-top:0}
+  .tl li{border-top:2px solid var(--ink)}
+}
+@media(max-width:760px){
+  .role,.proj,.skills,.contact .wrap{grid-template-columns:minmax(0,1fr)}
+  .cards{grid-template-columns:minmax(0,1fr)}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<!-- ===================== HEADER ===================== -->
+<header class="top">
+  <div class="wrap">
+    <b>Tanya Saraswat</b>
+    <nav aria-label="Sections">
+      <a href="#experience">Experience</a>
+      <a href="#projects">Projects</a>
+      <a href="#skills">Skills</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+<!-- ===================== INTRODUCTION ===================== -->
+<section class="hero wrap" aria-label="Introduction">
+  <span class="kicker">Customer Success · Hyderabad</span>
+  <h1>Customer Success professional who turns client data into action</h1>
+  <p>Four years owning enterprise client relationships at HDFC Bank and supporting an insurance-software rollout at PwC. I'm now bringing that work into SaaS Customer Success, with hands-on projects in Power BI, SQL, Make.com and HubSpot.</p>
+  <div class="btns">
+    <a class="btn pri" href="#projects">See my work</a>
+    <a class="btn" href="resume.pdf" download>Download resume</a>
+    <a class="btn" href="mailto:tanya.saraswat8@gmail.com">Email me</a>
+    <a class="btn" href="https://www.linkedin.com/in/tanyasaraswat08">LinkedIn</a>
+  </div>
+
+  <!-- KEY FIGURES: edit the number and the line under it -->
+  <div class="figs" aria-label="Career highlights">
+    <div><strong>50+</strong><span>enterprise accounts in my book of business</span></div>
+    <div><strong>45+</strong><span>enterprise clients onboarded</span></div>
+    <div><strong>95%+</strong><span>of retention and expansion targets met</span></div>
+    <div><strong>4 years</strong><span>in client-facing roles</span></div>
+  </div>
+</section>
+
+<!-- ===================== CAREER TIMELINE ===================== -->
+<section class="band wrap" aria-labelledby="journey-h">
+  <h2 id="journey-h" class="h2">From banking relationships to SaaS Customer Success</h2>
+  <ol class="tl">
+    <li><span class="d">2020 – 2022</span><b>MBA, Marketing &amp; HR</b><p>ICFAI Business School, Hyderabad</p></li>
+    <li><span class="d">Jun – Nov 2022</span><b>PwC</b><p>Associate Business Analyst on an insurance-software implementation</p></li>
+    <li><span class="d">Jan 2023 – May 2026</span><b>HDFC Bank</b><p>Customer Success Manager for a book of 50+ enterprise accounts</p></li>
+    <li class="now"><span class="d">2026 – now</span><b>SaaS Customer Success</b><p>Building hands-on skills in CS analytics, automation and CRM</p></li>
+  </ol>
+</section>
+
+<!-- ===================== EXPERIENCE ===================== -->
+<section id="experience" class="band soft" aria-labelledby="exp-h">
+  <div class="wrap">
+    <h2 id="exp-h" class="h2">Experience</h2>
+
+    <!-- HDFC BANK -->
+    <div class="role">
+      <div>
+        <h3>Customer Success Manager</h3>
+        <div class="d">HDFC Bank · Hyderabad · Jan 2023 – May 2026</div>
+      </div>
+      <div>
+        <p>I looked after a book of business of 50+ enterprise accounts from onboarding through renewal, running the renewal, upsell and cross-sell conversations for each one and consistently exceeding 95% of retention and expansion targets. Some clients I onboarded years ago still reach out to me for advice.</p>
+        <div class="cards">
+          <div class="card"><h4>Book of business</h4><p>50+ enterprise accounts, including GCC, MNC and Fortune 500 clients.</p></div>
+          <div class="card"><h4>Onboarding playbook</h4><p>Built a playbook with clear milestones, workflows and owners, and used it to onboard 45+ enterprise clients.</p></div>
+          <div class="card"><h4>QBRs and CXO relationships</h4><p>Led quarterly business reviews with senior client stakeholders, up to CXO level.</p></div>
+          <div class="card"><h4>Renewals and expansion</h4><p>Spotted upsell and cross-sell opportunities and moved clients from a single product to several.</p></div>
+          <div class="card"><h4>Data-driven account health</h4><p>Tracked account health, pipeline and KPIs through CRM dashboards to prioritise high-value accounts.</p></div>
+          <div class="card"><h4>Process and team enablement</h4><p>Worked with operations, credit and compliance to meet SLAs, and trained new joiners. Recognised with a Certificate of Appreciation.</p></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- PRODUCT DEMOS: to add a demo, copy one "card demo" block -->
+    <div class="demos" aria-labelledby="demos-h">
+      <h3 id="demos-h">Product demos</h3>
+      <p class="lede">Enterprise banking platforms I presented to clients' finance teams.</p>
+      <div class="cards">
+        <div class="card demo">
+          <h4>Corporate Internet Banking (ENet)</h4>
+          <p>Round-the-clock online access to company accounts, with tools for cash flow, bulk payments and salary disbursement.</p>
+          <dl><dt>Presented to</dt><dd>Finance teams of multiple GCC clients</dd></dl>
+          <span class="tag">Outcome: one MNC client moved payroll for 100 employees to HDFC</span>
+        </div>
+        <div class="card demo">
+          <h4>CBX (Corporate Banking eXperience)</h4>
+          <p>One view across multi-company accounts, with real-time statements and online payments.</p>
+          <dl><dt>Presented to</dt><dd>Finance teams of multiple GCC clients</dd></dl>
+        </div>
+        <div class="card demo">
+          <h4>SmartHub</h4>
+          <p>A unified dashboard for tracking and managing all collections.</p>
+          <dl><dt>Presented to</dt><dd>Finance teams of multiple GCC clients</dd></dl>
+        </div>
+      </div>
+    </div>
+
+    <!-- PWC -->
+    <div class="role">
+      <div>
+        <h3>Associate Business Analyst</h3>
+        <div class="d">PwC · Bangalore · Jun – Nov 2022</div>
+      </div>
+      <div>
+        <p>Gathered business requirements from onshore and offshore stakeholders on global property and casualty insurance projects, and wrote the functional specifications, workflows and documentation used to configure, test and run UAT on Guidewire PolicyCenter, an enterprise SaaS platform.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== PROJECTS =====================
+     Each project is one <article class="proj"> block.
+     To add a new project: copy a whole block (from <article> to </article>),
+     paste it below the last one, change the text, and put its screenshot
+     in the images folder.
+     ====================================================== -->
+<section id="projects" class="band wrap" aria-labelledby="proj-h">
+  <h2 id="proj-h" class="h2">Projects</h2>
+  <p class="lede">Self-initiated projects that answer real Customer Success questions. All are built on fictional sample data for 30 insurance-software customers.</p>
+
+  <!-- PROJECT 1 -->
+  <article class="proj">
+    <figure class="shot">
+      <img src="images/project1-dashboard.png" alt="Power BI portfolio overview page with cards for ending ARR, NRR, GRR and adoption, and a bar chart of ARR by segment" loading="lazy">
+      <figcaption>Portfolio overview page of the Power BI dashboard</figcaption>
+    </figure>
+    <div>
+      <span class="kicker">Project 1</span>
+      <h3>Customer Health Dashboard</h3>
+      <p class="sum">A three-page Power BI dashboard showing which customers are healthy, which are at risk before renewal, and how well the portfolio keeps its revenue.</p>
+      <ul>
+        <li><b>NRR 95.7%, GRR 88.3%:</b> expansion didn't cover losses, so protecting existing customers comes first.</li>
+        <li><b>6 customers</b> fell from about 80% adoption to below 50%, while overall adoption rose.</li>
+        <li><b>5 of 22</b> upcoming renewals flagged at risk; 3 renew by February.</li>
+      </ul>
+      <ul class="tools" aria-label="Tools"><li>Power BI</li><li>DAX</li><li>Power Query</li><li>Excel</li></ul>
+      <a class="btn" href="https://github.com/tansaras08/cs-health-dashboard-powerbi">View on GitHub</a>
+    </div>
+  </article>
+
+  <!-- PROJECT 2 -->
+  <article class="proj">
+    <figure class="shot">
+      <img src="images/project2-sql.png" alt="SQL query in DB Browser for SQLite listing open critical support tickets, with its results" loading="lazy">
+      <figcaption>A query running in DB Browser for SQLite</figcaption>
+    </figure>
+    <div>
+      <span class="kicker">Project 2</span>
+      <h3>Customer Success SQL Analysis</h3>
+      <p class="sum">Answering everyday CS questions by writing SQL directly against a customer database: satisfaction, adoption, support demand and CSM workload.</p>
+      <ul>
+        <li><b>8 of 30</b> customers are detractors; 5 of them are Mid-Market.</li>
+        <li><b>2 critical tickets</b> are still open, both for customers among the lowest adopters.</li>
+        <li><b>Training requests</b> are the most common ticket type, pointing to onboarding gaps.</li>
+      </ul>
+      <ul class="tools" aria-label="Tools"><li>SQL</li><li>SQLite</li><li>DB Browser for SQLite</li></ul>
+      <a class="btn" href="https://github.com/tansaras08/cs-sql-analysis">View on GitHub</a>
+    </div>
+  </article>
+
+  <!-- PROJECT 3 -->
+  <article class="proj">
+    <figure class="shot">
+      <img src="images/project3-alert-email.png" alt="Automated health alert email for Lotus Health Cover, showing its health score, adoption, NPS, open tickets, renewal date and ARR" loading="lazy">
+      <figcaption>An automated alert email, as the CSM receives it</figcaption>
+    </figure>
+    <div>
+      <span class="kicker">Project 3</span>
+      <h3>Customer Health Alert Automation</h3>
+      <p class="sum">When a customer's health score drops below 60, the CSM automatically gets an alert email and a follow-up task in HubSpot, and the customer is marked so the alert is never repeated.</p>
+      <ul>
+        <li><b>6 of 28</b> active customers flagged, matching the at-risk accounts found in the dashboard.</li>
+        <li><b>One run:</b> 6 alerts and 6 HubSpot tasks, with no repeat alerts for customers already marked.</li>
+        <li><b>$1.22M</b> renewal pipeline in HubSpot with a weighted forecast of $517K.</li>
+      </ul>
+      <ul class="tools" aria-label="Tools"><li>Make.com</li><li>HubSpot CRM</li><li>Google Sheets</li><li>Gmail</li></ul>
+      <a class="btn" href="https://github.com/tansaras08/cs-health-alert-automation">View on GitHub</a>
+    </div>
+  </article>
+
+  <!-- COMING NEXT: replace with a full project block once it's finished -->
+  <div class="next">
+    <h3>Coming next: Customer Success case study</h3>
+    <p>One customer's story told the way marketing would publish it: the challenge, the actions taken and the before-and-after results.</p>
+  </div>
+</section>
+
+<!-- ===================== SKILLS & CREDENTIALS ===================== -->
+<section id="skills" class="band soft" aria-labelledby="skills-h">
+  <div class="wrap">
+    <h2 id="skills-h" class="h2">Skills and credentials</h2>
+    <div class="skills">
+      <div>
+        <h3>Customer Success</h3>
+        <ul>
+          <li>Renewals, upsell and cross-sell</li>
+          <li>Onboarding playbooks</li>
+          <li>QBRs and executive presentations</li>
+          <li>Stakeholder management up to CXO level</li>
+          <li>Process documentation and SLAs</li>
+          <li>Product demos</li>
+        </ul>
+      </div>
+      <div>
+        <h3>Data and tools</h3>
+        <ul>
+          <li>Power BI, DAX, Power Query</li>
+          <li>SQL (SQLite)</li>
+          <li>Excel and Google Sheets</li>
+          <li>HubSpot CRM, Salesforce CRM, Gainsight</li>
+          <li>Make.com automation</li>
+          <li>ChatGPT and Claude</li>
+        </ul>
+      </div>
+      <div>
+        <h3>Certifications and education</h3>
+        <ul>
+          <li>Gainsight Fundamentals</li>
+          <li>Salesforce Essential Training</li>
+          <li>HubSpot CRM</li>
+          <li>Microsoft Business Analyst Fundamentals</li>
+          <li>Credit Risk Analysis &amp; AI-Powered Underwriting</li>
+          <li>MBA, Marketing &amp; HR <small>· ICFAI Business School, 2020 – 2022</small></li>
+          <li>B.Sc. <small>· Patna University, 2015 – 2018</small></li>
+          <li>Languages <small>· English, Hindi, Telugu (conversational)</small></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- ===================== CONTACT ===================== -->
+<section id="contact" class="contact band" aria-labelledby="contact-h">
+  <div class="wrap">
+    <div>
+      <h2 id="contact-h" class="h2">Let's talk</h2>
+      <p>Open to SaaS and fintech Customer Success roles in Hyderabad or remote.</p>
+    </div>
+    <div class="links">
+      <a href="mailto:tanya.saraswat8@gmail.com">tanya.saraswat8@gmail.com</a>
+      <a href="https://www.linkedin.com/in/tanyasaraswat08">linkedin.com/in/tanyasaraswat08</a>
+      <a href="https://github.com/tansaras08">github.com/tansaras08</a>
+      <a href="resume.pdf" download>Download resume (PDF)</a>
+    </div>
+  </div>
+</section>
+<footer class="foot">
+  <div class="wrap">
+    <span>© 2026 Tanya Saraswat</span>
+    <span>All portfolio projects are self-initiated and built on fictional sample data. Client names from my banking work are kept confidential.</span>
+  </div>
+</footer>
+
+</body>
+</html>
