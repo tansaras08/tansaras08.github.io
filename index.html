@@ -7,55 +7,61 @@
 <meta name="description" content="Tanya Saraswat: Customer Success professional with four years of enterprise client experience at HDFC Bank and PwC, building hands-on SaaS skills in Power BI, SQL, Make.com and HubSpot.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
 /* =====================================================================
    DESIGN (colours, fonts, layout). You normally don't need to edit this.
    To change the content, scroll down to the HTML sections below.
    ===================================================================== */
 :root{
-  --bg:#ffffff; --ink:#14213d; --mute:#55565a; --plate:#d8d8d4;
-  --soft:#f1f1ee; --line:#d0d0cc; --yel:#c9a227;
+  --bg:#fbfaf7; --ink:#14213d; --mute:#4a5468; --plate:#e6e2d6;
+  --soft:#f3f1ea; --line:#ddd8cb; --yel:#c9a227;
+  --navy:#14213d; --cream:#f5f1e6; --gold:#d9b84a; --serif:"Cormorant Garamond",Georgia,serif;
 }
 *{box-sizing:border-box;min-width:0}
 html{scroll-behavior:smooth;scroll-padding-top:72px}
-body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 "Hanken Grotesk",system-ui,sans-serif}
-h1,h2,h3{font-weight:700;letter-spacing:-.02em;line-height:1.1;margin:0;text-wrap:balance}
+body{margin:0;background:var(--bg);color:#1d2433;font:16px/1.65 "Inter",system-ui,sans-serif}
+h1,h2,h3{font-weight:700;letter-spacing:-.01em;line-height:1.12;margin:0;text-wrap:balance;color:var(--ink)}
+h1,h2{font-family:var(--serif);font-weight:600}
 a{color:inherit}
 img{max-width:100%;display:block}
 .wrap{max-width:1180px;margin:0 auto;padding-inline:max(5vw,18px)}
 .band{padding-block:clamp(44px,6vw,80px)}
 .soft{background:var(--soft)}
-.h2{font-size:clamp(28px,3.4vw,40px)}
+.h2{font-size:clamp(32px,3.8vw,46px)}
 .lede{color:var(--mute);margin:12px 0 0;max-width:64ch}
-.kicker{display:inline-block;background:var(--yel);color:#111;font-weight:700;font-size:13.5px;padding:3px 10px;border-radius:3px;margin-bottom:12px}
+.kicker{display:inline-block;background:var(--yel);color:var(--navy);font-weight:700;font-size:13.5px;padding:3px 10px;border-radius:3px;margin-bottom:12px}
 
 /* header */
-.top{position:sticky;top:0;z-index:5;background:rgba(255,255,255,.94);backdrop-filter:blur(6px);border-bottom:1px solid var(--line)}
+.top{position:sticky;top:0;z-index:5;background:rgba(20,33,61,.97);color:var(--cream);backdrop-filter:blur(6px);border-bottom:1px solid var(--line)}
 .top .wrap{display:flex;align-items:center;justify-content:space-between;gap:14px;min-height:60px;flex-wrap:wrap}
-.top b{font-size:17px}
+.top b{font-family:var(--serif);font-size:22px;font-weight:600;color:var(--cream)}
 .top nav{display:flex;gap:2px;flex-wrap:wrap}
-.top nav a{text-decoration:none;padding:10px 12px;border-radius:6px;font-weight:500;color:var(--mute)}
-.top nav a:hover,.top nav a:focus-visible{color:var(--ink);background:var(--soft);outline:none}
+.top nav a{text-decoration:none;padding:10px 12px;border-radius:6px;font-weight:500;color:#c8ccd8}
+.top nav a:hover,.top nav a:focus-visible{color:var(--gold);background:rgba(255,255,255,.06);outline:none}
 
 /* introduction */
-.hero{padding-top:clamp(40px,6vw,80px)}
-.hero h1{font-size:clamp(36px,5vw,58px);max-width:18ch}
-.hero p{font-size:18px;color:var(--mute);max-width:62ch;margin:18px 0 0}
+.heroband{background:var(--navy);color:var(--cream)}
+.hero{padding-top:clamp(44px,6vw,84px);padding-bottom:clamp(40px,5vw,64px)}
+.hero .kicker{background:transparent;color:var(--gold);letter-spacing:.2em;text-transform:uppercase;padding:0;font-weight:600}
+.hero h1{font-size:clamp(40px,5.6vw,66px);max-width:22ch;color:var(--cream)}
+.hero p{font-size:18px;color:#c8ccd8;max-width:62ch;margin:18px 0 0}
 .btns{display:flex;flex-wrap:wrap;gap:10px;margin-top:26px}
 .btn{display:inline-flex;align-items:center;min-height:46px;padding:0 18px;border-radius:6px;font-weight:600;text-decoration:none;border:1.5px solid var(--ink)}
 .btn.pri{background:var(--ink);color:#fff}
+.hero .btn{border-color:rgba(245,241,230,.55);color:var(--cream)}
+.hero .btn.pri{background:var(--gold);border-color:var(--gold);color:var(--navy)}
 .btn:hover,.btn:focus-visible{outline:3px solid var(--yel);outline-offset:2px}
-.figs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;margin-top:clamp(36px,5vw,56px);border-top:2px solid var(--ink)}
+.figs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;margin-top:clamp(36px,5vw,56px);border-top:1px solid var(--gold)}
 .figs div{padding:16px 16px 0 0}
-.figs strong{display:block;font-size:clamp(28px,3.2vw,40px);letter-spacing:-.02em;line-height:1.1}
-.figs span{display:block;font-size:14.5px;color:var(--mute);margin-top:4px}
+.figs strong{display:block;font-family:var(--serif);font-weight:600;font-size:clamp(34px,3.6vw,46px);line-height:1.05;color:var(--gold)}
+.figs span{display:block;font-size:14.5px;color:#c8ccd8;margin-top:4px}
 
 /* timeline */
 .tl{list-style:none;margin:30px 0 0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border-top:2px solid var(--ink)}
 .tl li{position:relative;padding:22px 18px 0 0}
 .tl li::before{content:"";position:absolute;top:-8px;left:0;width:14px;height:14px;border-radius:50%;background:var(--bg);border:2px solid var(--ink)}
-.tl li.now::before{background:var(--yel)}
+.tl li.now::before{background:var(--yel);border-color:var(--yel)}
 .tl .d{display:block;font-size:14px;color:var(--mute)}
 .tl b{display:block;margin-top:2px}
 .tl p{margin:6px 0 0;font-size:15px;color:var(--mute)}
@@ -69,11 +75,13 @@ img{max-width:100%;display:block}
 .card{background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:18px}
 .card h4{margin:0 0 6px;font-size:16.5px}
 .card p{margin:0;font-size:15px;color:var(--mute)}
-.demos{margin-top:40px;background:var(--plate);border-radius:10px;padding:clamp(18px,3vw,32px)}
-.demos h3{font-size:22px}
-.demos .lede{color:#333}
+.demos{margin-top:40px;background:var(--navy);color:var(--cream);border-radius:10px;padding:clamp(18px,3vw,32px)}
+.demos h3{font-size:22px;color:var(--cream)}
+.demos .card{color:#1d2433}
+.demos .card h4,.demo dt{color:var(--navy)}
+.demos .lede{color:#c8ccd8}
 .demos .cards{margin-top:18px}
-.demo .tag{display:inline-block;font-size:12.5px;font-weight:700;background:var(--yel);color:#111;padding:2px 8px;border-radius:3px;margin-top:10px}
+.demo .tag{display:inline-block;font-size:12.5px;font-weight:700;background:var(--yel);color:var(--navy);padding:2px 8px;border-radius:3px;margin-top:10px}
 .demo dl{margin:10px 0 0;font-size:14.5px}
 .demo dt{font-weight:700}
 .demo dd{margin:0 0 6px;color:var(--mute)}
@@ -103,13 +111,14 @@ img{max-width:100%;display:block}
 .skills li small{color:var(--mute)}
 
 /* contact */
-.contact{background:var(--ink);color:#fff}
+.contact{background:var(--navy);color:var(--cream)}
+.contact h2{color:var(--cream)}
 .contact .wrap{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:28px;align-items:end}
 .contact p{opacity:.85;margin:12px 0 0}
 .links{display:grid;gap:12px;font-size:17px}
 .links a{color:#fff;text-underline-offset:4px;overflow-wrap:anywhere}
-.links a:hover,.links a:focus-visible{color:var(--yel)}
-footer.foot{background:var(--ink);color:#fff;opacity:.92;font-size:13.5px;border-top:1px solid #333}
+.links a:hover,.links a:focus-visible{color:var(--gold)}
+footer.foot{background:var(--navy);color:#c8ccd8;font-size:13.5px;border-top:1px solid rgba(201,162,39,.35)}
 footer.foot .wrap{padding-block:20px;display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap}
 
 @media(max-width:900px){
@@ -144,7 +153,7 @@ footer.foot .wrap{padding-block:20px;display:flex;justify-content:space-between;
 <main>
 
 <!-- ===================== INTRODUCTION ===================== -->
-<section class="hero wrap" aria-label="Introduction">
+<div class="heroband"><section class="hero wrap" aria-label="Introduction">
   <span class="kicker">Customer Success · Hyderabad</span>
   <h1>Customer Success professional who turns client data into action</h1>
   <p>Four years owning enterprise client relationships at HDFC Bank and supporting an insurance-software rollout at PwC. I'm now bringing that work into SaaS Customer Success, with hands-on projects in Power BI, SQL, Make.com and HubSpot.</p>
@@ -162,7 +171,7 @@ footer.foot .wrap{padding-block:20px;display:flex;justify-content:space-between;
     <div><strong>95%+</strong><span>of retention and expansion targets met</span></div>
     <div><strong>4 years</strong><span>in client-facing roles</span></div>
   </div>
-</section>
+</section></div>
 
 <!-- ===================== CAREER TIMELINE ===================== -->
 <section class="band wrap" aria-labelledby="journey-h">
